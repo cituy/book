@@ -24,6 +24,14 @@
     "status": true
   },
   {
+    "wallet": "CellFin",
+    "bn": "সেলফিন",
+    "number": "01871626060",
+    "method": "cellfin",
+    "icon": "https://iili.io/ourAlKG.png",
+    "status": true
+  },
+  {
     "wallet": "Upay",
     "bn": "উপায়",
     "number": "01871626060",
